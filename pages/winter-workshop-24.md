@@ -7,9 +7,6 @@ opengraph:
 {% from "_macros.html" import button, youtube %}
 
 
-![MIDL Winter Workshop](/images/winter-workshop/background_cropped.jpg)
-
-
 <h1 style="font-size: 30px; margin-top: 30px; margin-bottom: 24px">Winter Workshop 2024</h1>
 
 The MIDL Foundation is proud to present the the next online event within its annual cycle: The MIDL Winter Workshop 2024! Two parallel workshops, specifically designed for young researchers, and exactly at the time of the (academic) year where you need them the most!
