@@ -7,7 +7,6 @@ opengraph:
 {% from "_macros.html" import button %}
 
 
-![MIDL Winter Workshop](/images/winter-workshop/background_cropped.jpg)
 
 
 <h1 style="font-size: 30px; margin-top: 30px; margin-bottom: 24px">Winter Workshop 2021</h1>
