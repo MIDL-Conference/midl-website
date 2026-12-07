@@ -21,6 +21,7 @@ Whether you're just starting to explore clinical collaborations or looking to de
 The event will take place on **November 19th, 13:00-15:00 UTC+0** as a virtual Zoom event. Please register using the link below to receive Zoom links for the event. The event will be free of charge.
 
 {{ button("Registration Link", "https://forms.gle/eSSH52hhB6RZHRpP8") }}
+{{ button("Meet the Clinic Zoom Recording", "https://drive.google.com/file/d/1TseyEw3tfd07AmwFLppyLkwD4Nd4sti_/view?usp=sharing") }}
 
 Join us to learn how to turn cross-disciplinary connections into lasting, impactful collaborations.
 
