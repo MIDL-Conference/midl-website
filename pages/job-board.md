@@ -5,13 +5,16 @@ title: Job board
 
 To add a new listing, please contact [webmaster@midl.io](mailto:webmaster@midl.io)
 
+* **University of Luebeck** Medical Deep Learning [Research Assistant 100% PhD Position 3 years (m/f/d) Hybrid Visual Foundation Models](https://stellenangebote.uni-luebeck.de/jobposting/fe6ad08d12226b6b585a2ca8c81c85df695450f8). deadline: December 28, 2026 
+
 * **RWTH Aachen** Department of Diagnostic and Interventional Radiology  [Fully Funded PhD Position on Differential Privacy for Medical Deep Learning (m/f/d)](https://arasteh.ai/opening-phd-differential-privacy.html). deadline: November 30, 2026
 
 * **University of Oklahoma** [Research Assistant Professor of Computer Science - Medical Imaging Informatics and AI for Translational Cancer Research](https://apply.interfolio.com/191967)
   
 * **University Medical Center Göttingen, Germany** [2 Research Fellow positions in Surgical Video Analysis](/job/CDS_JobOffering.pdf)
+
 * **University of Luebeck, Germany** (Co-opted with Prof. Mattias Heinrich's: lab) [Tenure-track assistant professorship, Data Synthesis and Foundation Models in Medicine](https://stellenangebote.uni-luebeck.de/jobposting/440e3d1aa236e21361f313d202edabb4f21201c00)
-* **University of Luebeck, Germany** (Co-opted with Prof. Mattias Heinrich's: lab) [Tenure-track assistant professorship, Data Synthesis and Foundation Models in Medicine](https://stellenangebote.uni-luebeck.de/jobposting/440e3d1aa236e21361f313d202edabb4f21201c00)
+
 * **Icahn School of Medicine at Mount Sinai (New York, NY, USA)** [Postdoctoral Research Fellow in Multimodal AI for Prostate Cancer Imaging](https://careers.mountsinai.org/jobs/3039272?lang=en-us)
 * **Harvard Medical School (Quin), US** [Research Fellow / Research Scientist Generative AI, Vision-Language Models, and Medical Image Analysis, ASAP](https://labs.childrenshospital.org/files/quin/files/documents/quin_ai_job_ad_bch_hms.pdf)
 * **University of Montpellier, France** PINKCC lab, pinkcc.com [Postdoctoral Position:
